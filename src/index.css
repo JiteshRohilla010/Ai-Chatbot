@@ -1,0 +1,50 @@
+/* Global & App Layout */
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #f4f6f8;
+}
+
+.app {
+  font-family: sans-serif;
+  background-color: #f4f6f8;
+  padding: 0 1rem;
+}
+
+/* background animation */
+.bg-gradient-animated {
+  background: linear-gradient(-45deg, #f3ec78, #af4261, #00c9ff, #92fe9d);
+  background-size: 400% 400%;
+  animation: gradientFlow 15s ease infinite;
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* glow particle floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+/* smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 100, 100, 0.3);
+  border-radius: 6px;
+}
+
+
+
+
+
+
+
+
